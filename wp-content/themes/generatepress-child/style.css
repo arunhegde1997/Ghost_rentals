@@ -1,0 +1,440 @@
+/*
+ Theme Name: GeneratePress Child
+ Theme URI: https://generatepress.com
+ Description: Child theme for the GeneratePress theme
+ Author: Arun Hegde
+ Author URI: https://yourwebsite.com
+ Template: generatepress
+ Version: 1.0
+*/
+
+/* You can add your custom CSS below */
+/* body {
+  height: auto; 
+  background: linear-gradient(
+    to bottom,
+    green 0% 10%,       
+    blue 10% 20%,        
+    red 20% 40%,         
+    black 40% 100%       
+  );
+} */
+
+
+/* h2.elementor-heading-title.elementor-size-default {
+    padding-top: 224px;
+} */
+
+
+@font-face {
+  font-family: 'RedHatDisplay-Bold';
+  src: url('http://localhost/ghost_rentals/wp-content/themes/generatepress-child/fonts/RedHatDisplay-Bold.woff2') format('woff2'),
+       url('http://localhost/ghost_rentals/wp-content/themes/generatepress-child/fonts/RedHatDisplay-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'RedHatDisplay-Regular';
+  src: url('http://localhost/ghost_rentals/wp-content/themes/generatepress-child/fonts/RedHatDisplay-Regular.woff2') format('woff2'),
+       url('http://localhost/ghost_rentals/wp-content/themes/generatepress-child/fonts/RedHatDisplay-Regular.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+}
+ .framer-styles-preset-19xbxza{
+  font-family: sans-serif;
+  font-size:27px;
+  text-align:center;
+  line-height:18.5px;
+  font-weight:400;
+ }
+
+  .post-item {background-color: var(--token-af479d8e-9716-4b53-986c-461318e4acf0, #2a2a2d);
+    width: 100%;
+    border-radius: 44px;
+    box-shadow: inset 0px 1px 0px 0px var(--token-53a3fdd6-bd8b-4005-902d-5e2ff1708d28, rgb(89, 89, 117)), 0px 2px 8px 0px rgba(6, 6, 22, 0.3), 0px 28px 40px -8px rgba(6, 6, 22, 0.4);
+    opacity: 1;
+    will-change: auto;
+    width: 800px;
+    height: auto;
+ }
+
+.ymc-smart-filter-container .container-posts .post-layout1 .ymc-post-layout1 .title a{
+  color:white;
+  font-size:42px;
+ }
+
+ .ymc-smart-filter-container .container-posts .post-layout1 .ymc-post-layout1 .excerpt{
+  color:white !important;
+   font-size:22px;
+ }
+
+  .ymc-smart-filter-container, .ymc-extra-filter, .ymc-extra-search, .ymc-extra-sort {
+    max-width:91% !important;
+  }
+
+  .ymc-smart-filter-container .container-posts .post-layout1 .ymc-post-layout1 .media img{
+    height:450px;
+  }
+  .title{
+    padding-top:100px;
+    padding-bottom:50px;
+    font-family:RedHat-Bold;
+  }
+  .excerpt {
+    padding-bottom: 20px;
+}
+.ymc-smart-filter-container .container-posts .post-layout1 .ymc-post-layout1 .media img {
+    height: 450px;
+    border-radius: 35px;
+    margin: 0  !important;
+  
+}
+.ymc-smart-filter-container .container-posts .post-layout1 .ymc-post-layout1{
+    width:100%;
+  }
+.ymc-smart-filter-container .container-posts .post-layout1 .ymc-post-layout1 .media, .ymc-extra-filter .container-posts .post-layout1 .ymc-post-layout1 .media, .ymc-extra-search .container-posts .post-layout1 .ymc-post-layout1 .media, .ymc-extra-sort .container-posts .post-layout1 .ymc-post-layout1 .media {
+    margin: 20px !important;
+    border-radius: 35px;
+}
+
+.post-entry.ymc-xs-col-1.ymc-sm-col-1.ymc-md-col-2.ymc-lg-col-2.ymc-xl-col-2.ymc-xxl-col-2.post-layout1.post-layout1-72.post-layout1-72-1 {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 80px;
+    row-gap:40px;
+}
+
+svg#Layer_2 {
+    height: 40px;
+    width: 40px;
+   
+   
+}
+
+.ymc-post-layout1  svg#Layer_2{
+ position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 1.5em;
+  color: white;
+  transition: transform 0.3s ease;
+}
+.ymc-post-layout1:hover svg#Layer_2:hover {
+transform: rotate(-45deg);
+ 
+}
+ul.filter-entry {
+    justify-content: center !important;
+  
+}
+a.filter-link {
+  background:#ced6df !important;
+  color:black !important;
+  border-radius:40px !important;
+}
+a.filter-link.active {
+    background: #2a2a2d !important;
+    color: white !important;
+}
+.ymc-smart-filter-container .container-posts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start !important; /* ✅ allow boxes to take own height */
+  row-gap:20px !important;
+}
+
+.ymc-smart-filter-container .container-posts .post-layout1 .ymc-post-layout1 {
+  height: auto !important; /* ✅ no fixed height */
+  align-self: flex-start !important; /* ensures this box doesn't stretch */
+  grid-auto-rows: auto !important;
+}
+header.title {
+padding: 80px 30px 10px 30px !important;
+}
+.excerpt {
+padding: 10px 30px !important;
+}
+
+
+@media (max-width:1440px){
+  
+  img.attachment-full.size-full.wp-post-image {
+    height: 300px !important;
+}
+h2.elementor-heading-title.elementor-size-default {
+    font-size: 63px !important;
+}
+.ymc-smart-filter-container .container-posts .post-layout1 .ymc-post-layout1 .title a {
+    font-size: 32px;
+}
+.ymc-smart-filter-container, .ymc-extra-filter, .ymc-extra-search, .ymc-extra-sort {
+    max-width:100% !important;
+  }
+  .post-entry.ymc-xs-col-1.ymc-sm-col-1.ymc-md-col-2.ymc-lg-col-2.ymc-xl-col-2.ymc-xxl-col-2.post-layout1.post-layout1-72.post-layout1-72-1 {
+    column-gap: 50px;
+}
+.ymc-smart-filter-container .container-posts .post-layout1 .ymc-post-layout1{
+          padding: 05px !important;
+    }
+ 
+
+}
+@media (max-width:1024px){
+   .post-entry.ymc-xs-col-1.ymc-sm-col-1.ymc-md-col-2.ymc-lg-col-2.ymc-xl-col-2.ymc-xxl-col-2.post-layout1.post-layout1-72.post-layout1-72-1 {
+  grid-template-columns: repeat(1, 1fr);
+    column-gap: 80px;
+    row-gap:40px;
+}
+}
+ 
+@media (max-width: 768px) {
+    .separate-containers .inside-article, .separate-containers .comments-area, .separate-containers .page-header, .separate-containers .paging-navigation, .one-container .site-content, .inside-page-header {
+        padding: 0px;
+    }
+        img.attachment-full.size-full.wp-post-image {
+        height: 450px !important;
+    }
+    .ymc-smart-filter-container .container-posts .post-layout1 .ymc-post-layout1{
+          padding: 05px !important;
+    }
+    .ymc-smart-filter-container .container-posts .post-layout1 .ymc-post-layout1 .media img {
+    border-radius: -11px;
+}
+}
+
+
+
+/* HEADER SECTION  */
+.site-header {
+    background-color:black !important;
+    height: 86px;
+}
+
+.main-navigation .inside-navigation {
+background-color: black;
+}
+
+.main-navigation .main-nav ul li a, .main-navigation .menu-toggle, .main-navigation .menu-bar-items {
+    color: white;
+}
+
+.site-header  img{
+    width: 180px;
+    height: 35px;
+}
+
+
+
+
+
+/* FOOTER SECTION */
+.footer-logo img{
+	width:180px;
+    height:120px;
+}
+.footer-main{
+	background-color: #1D1D1D;
+	color: white;
+  gap:90px;
+	}
+
+.footer-flex{
+	display: flex;
+	justify-content: space-around;
+	padding: 100px 0 0;
+}
+
+
+.site-footer{
+	display:none
+}
+
+.both-assets{
+  display:flex;
+  flex-direction:row;
+  gap:40px;
+
+}
+ /* .Company{
+	display:flex;
+	flex-direction:row;
+	gap:60px;
+}  */
+
+.company{
+  display:block;
+}
+.company-support{
+	display:flex;
+	flex-direction:row;
+	gap:30px;
+}
+
+.footer-end{ 
+	display:flex;
+	justify-content: space-around;
+  margin-top:20px;
+}
+.footer-head{
+	font-size: 16px;
+  font-weight:500;
+	color:white;
+	font-family:'RedHatDisplay-Bold';
+}
+
+li{
+	list-style: none;
+	line-height:34px !important;
+}
+li a{
+	text-decoration: none;
+	color:#f3f3f3;
+	font-family:'RedHatDisplay-Regular';
+  font-size:14px;
+  font-weight: 300;
+  
+}
+li a:hover{
+  color:white;
+  font-weight:bold;
+
+}
+
+
+.footer-head {
+    font-size: 22px;
+    font-weight: 700;
+    
+}
+
+.social-item {
+  display:flex;
+  align-items: center;
+  gap: 8px;
+  }
+.social-item img {
+    width: 17px;     /* Adjust size to match screenshot */
+    height: 17px;
+    object-fit: contain;
+    display:inline-block
+}
+
+.list-head{
+  font-weight:500;
+}
+.tiktok{
+  color:white;
+}
+.pixtar {
+    display: flex;
+    align-items: center;   /* vertically align image + text */
+    gap: 6px;              /* spacing between text and image */
+    justify-content: center;  /* center whole line */
+    font-size: 16px;
+}
+
+.pixtar img {
+    width: 18px;           /* adjust icon size */
+    height: 18px;
+    object-fit: contain;
+}
+
+.pixtar .heart {
+    display: flex;         /* makes anchor wrap image neatly */
+    align-items: center;
+}
+.footer-end p{
+  font-family:'RedHatDisplay-Regular' ;
+  font-size:16px;
+  font-weight: 200;
+}
+.pixtar-web{
+  font-weight:500;
+} 
+
+
+@media (max-width:980px) {
+   .footer-main div{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  } 
+  
+.display-flex{
+  display:flex;
+  flex-direction:column;
+}
+.connect:{
+  margin-bottom: 20px;;
+}
+.connect ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center; /* center everything */
+}
+
+.connect .list-head {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: white; /* optional */
+}
+
+.connect ul li {
+  display: inline-block;   /* make icons sit in one row */
+  margin: 0 12px;          /* space between icons */
+}
+
+.social-item img {
+  width: 30px;   /* adjust size to match your design */
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.social-item span {
+  display: none;  /* hide text under icons like screenshot */
+}
+.social-item img {
+  width: 17px;
+  height:17px;
+}
+  .footer-main .both-assets {
+    display: flex !important;
+    flex-direction: row;
+    flex-wrap: nowrap;             
+    gap: 112px;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    margin-top: 20px;
+    
+  }
+
+  .both-assets{
+    margin-right:20px!important;
+  }
+  .connect{
+    margin-top:-60px;
+    
+  }
+  .connect h6{
+    font-size:16px !important;
+  }
+
+  .connect ul li {
+    margin: 0 8px; /* reduce space between icons */
+  }
+  .footer-end p{
+    font-size:14px !important;
+  }
+  li{
+    line-height: 30px !important;
+  }
+
+
+}
+
+
+
