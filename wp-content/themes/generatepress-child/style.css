@@ -204,7 +204,7 @@ h2.elementor-heading-title.elementor-size-default {
 
 
 
-/* HEADER SECTION  */
+/* HEADER SECTION 
 .site-header {
     background-color:black !important;
     height: 86px;
@@ -221,13 +221,13 @@ background-color: black;
 .site-header  img{
     width: 180px;
     height: 35px;
-}
+} */
 
 
 
 
-
-/* FOOTER SECTION */
+/* 
+FOOTER SECTION */
 .footer-logo img{
 	width:180px;
     height:120px;
@@ -438,3 +438,53 @@ li a:hover{
 
 
 
+
+
+/* related blogs */
+.related-posts {
+    margin-top: 50px;
+}
+
+.related-posts h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.related-card {
+    display: block;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.related-card:hover {
+    transform: translateY(-5px);
+}
+
+.related-image img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.related-content {
+    padding: 15px;
+}
+
+.related-content h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.related-content p {
+    font-size: 14px;
+    color: #666;
+}
